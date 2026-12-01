@@ -72,10 +72,10 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                291 commits         ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
-🌆 Daytime                219 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-🌃 Evening                369 commits         ████████░░░░░░░░░░░░░░░░░   30.17 % 
-🌙 Night                  344 commits         ███████░░░░░░░░░░░░░░░░░░   28.13 % 
+🌞 Morning                299 commits         ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
+🌆 Daytime                220 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+🌃 Evening                384 commits         ████████░░░░░░░░░░░░░░░░░   30.67 % 
+🌙 Night                  349 commits         ███████░░░░░░░░░░░░░░░░░░   27.88 % 
 ```
 
 
@@ -83,37 +83,42 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-TypeScript               1 hr 47 mins        ███████████████████████░░   93.65 % 
-Markdown                 7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+JSON                     59 mins             ████████████░░░░░░░░░░░░░   48.13 % 
+TypeScript               48 mins             ██████████░░░░░░░░░░░░░░░   39.26 % 
+JavaScript               7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+Markdown                 7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
 
 🔥 Editors: 
-Codex Vscode             1 hr 50 mins        ████████████████████████░   96.54 % 
-VS Code                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+VS Code                  1 hr 29 mins        ██████████████████░░░░░░░   72.10 % 
+Codex Vscode             16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
+Copilot CLI              14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
+Copilot                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
 
 🐱‍💻 Projects: 
-icegotcha-dot-me         1 hr 54 mins        █████████████████████████   100.00 % 
+digital-resume           1 hr 7 mins         ██████████████░░░░░░░░░░░   54.48 % 
+icegotcha-dot-me         56 mins             ███████████░░░░░░░░░░░░░░   45.52 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 54 mins (100.0%)
+⏱ AI Coding Time: 47 mins (38.52%)
 
-✍️ 466 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 114 lines written by AI, 81 lines written by hand (58.46% AI-written)
 
-🔤 146,780 Input Tokens, 41,150 Output Tokens
+🔤 173,007 Input Tokens, 15,363 Output Tokens
 
-💵 $2.09 Estimated AI Cost This Week
+💵 $0.62 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 15 AI Prompts
+🧠 4 AI Sessions, 12 AI Prompts
 
-GPT                      480 lines           █████████████████████████   100.00 % 
+GPT                      123 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,139 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+⚖️ Balanced with AI — 58.46% of written lines came from AI
+📚 Verbose Prompter — average 1,978 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 43.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -133,7 +138,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 00:38:59 UTC
+ Last Updated on 01/12/2026 08:41:36 UTC
 <!--END_SECTION:waka-->
 
 
