@@ -83,42 +83,21 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-JSON                     59 mins             █████████████░░░░░░░░░░░░   52.11 % 
-TypeScript               38 mins             ████████░░░░░░░░░░░░░░░░░   33.38 % 
-Markdown                 8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-JavaScript               7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
+Markdown                 1 min               ██████████████████████░░░   87.75 % 
+JSON                     0 secs              ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
 
 🔥 Editors: 
-VS Code                  1 hr 28 mins        ███████████████████░░░░░░   77.36 % 
-Copilot CLI              14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-Codex Vscode             8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
-Copilot                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+VS Code                  1 min               █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-digital-resume           1 hr 7 mins         ███████████████░░░░░░░░░░   58.97 % 
-icegotcha-dot-me         47 mins             ██████████░░░░░░░░░░░░░░░   41.03 % 
+icegotcha-dot-me         1 min               ██████████████████████░░░   87.75 % 
+digital-resume           0 secs              ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 37 mins (32.59%)
-
-✍️ 93 lines written by AI, 81 lines written by hand (53.45% AI-written)
-
-🔤 159,043 Input Tokens, 11,536 Output Tokens
-
-💵 $0.49 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 7 AI Prompts
-
-GPT                      102 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-⚖️ Balanced with AI — 53.45% of written lines came from AI
-📚 Verbose Prompter — average 2,264 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 47.69% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -138,7 +117,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:33:41 UTC
+ Last Updated on 08/12/2026 06:14:26 UTC
 <!--END_SECTION:waka-->
 
 
