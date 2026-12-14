@@ -83,19 +83,38 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+SQL                      45 mins             █████████████░░░░░░░░░░░░   52.91 % 
+TypeScript               31 mins             █████████░░░░░░░░░░░░░░░░   36.35 % 
+Bash                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Codex Vscode             44 mins             █████████████░░░░░░░░░░░░   51.17 % 
+VS Code                  42 mins             ████████████░░░░░░░░░░░░░   48.83 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+soulcoachbycal           1 hr 26 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 44 mins (51.17%)
+
+✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
+
+🔤 95,922 Input Tokens, 20,450 Output Tokens
+
+💵 $0.67 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 12 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 1,021 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -115,7 +134,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 07:42:13 UTC
+ Last Updated on 14/12/2026 08:11:24 UTC
 <!--END_SECTION:waka-->
 
 
