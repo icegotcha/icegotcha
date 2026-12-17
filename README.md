@@ -67,7 +67,7 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 ---
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-39%20hrs%2026%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -83,43 +83,43 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-Other                    6 hrs 18 mins       ███████████░░░░░░░░░░░░░░   42.99 % 
-Markdown                 3 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   23.78 % 
-TypeScript               3 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
-SQL                      49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
-Bash                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
+Other                    11 hrs 19 mins      ██████████████░░░░░░░░░░░   56.97 % 
+Markdown                 3 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+TypeScript               3 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
+SQL                      49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
+Bash                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 32 mins       █████████████░░░░░░░░░░░░   51.48 % 
-Codex Vscode             7 hrs 6 mins        ████████████░░░░░░░░░░░░░   48.52 % 
+VS Code                  12 hrs 46 mins      ████████████████░░░░░░░░░   64.24 % 
+Codex Vscode             7 hrs 6 mins        █████████░░░░░░░░░░░░░░░░   35.76 % 
 
 🐱‍💻 Projects: 
-soulcoachbycal           12 hrs 5 mins       █████████████████████░░░░   82.51 % 
-referenced-chatgpt-conver2 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-app                      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
-soulcoach-engineering    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+soulcoachbycal           17 hrs 7 mins       ██████████████████████░░░   86.10 % 
+referenced-chatgpt-conver2 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+app                      32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+soulcoach-engineering    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 4 mins (89.19%)
+⏱ AI Coding Time: 18 hrs 5 mins (91.03%)
 
-✍️ 2,149 lines written by AI, 17 lines written by hand (99.22% AI-written)
+✍️ 2,149 lines written by AI, 67 lines written by hand (96.98% AI-written)
 
-🔤 12,401,101 Input Tokens, 2,528,597 Output Tokens
+🔤 19,417,142 Input Tokens, 4,158,979 Output Tokens
 
-💵 $713.07 Estimated AI Cost This Week
+💵 $1182.38 Estimated AI Cost This Week
 
-🧠 95 AI Sessions, 91 AI Prompts
+🧠 114 AI Sessions, 100 AI Prompts
 
 GPT                      2,149 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.22% of written lines came from AI
-📚 Verbose Prompter — average 3,761 characters per prompt
+🤖 AI-Driven — 96.98% of written lines came from AI
+📚 Verbose Prompter — average 3,971 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 1.01% of changed lines were hand-edited
+🚀 High AI Trust — 3.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -139,7 +139,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:32:45 UTC
+ Last Updated on 17/12/2026 22:24:42 UTC
 <!--END_SECTION:waka-->
 
 
