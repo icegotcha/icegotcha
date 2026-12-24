@@ -83,28 +83,28 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-JSON                     33 mins             █████████████░░░░░░░░░░░░   50.13 % 
-TypeScript               11 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
-Python                   5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-JavaScript               4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-Markdown                 4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+JSON                     33 mins             ███████████████░░░░░░░░░░   60.79 % 
+Python                   5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+JavaScript               4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
+Markdown                 3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+SQL                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
 
 🔥 Editors: 
-VS Code                  1 hr 6 mins         █████████████████████████   99.31 % 
-Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+VS Code                  55 mins             █████████████████████████   99.16 % 
+Codex Vscode             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 
 🐱‍💻 Projects: 
-digital-resume           34 mins             █████████████░░░░░░░░░░░░   50.56 % 
-soulcoach-engineering    19 mins             ███████░░░░░░░░░░░░░░░░░░   28.26 % 
-app                      14 mins             █████░░░░░░░░░░░░░░░░░░░░   21.18 % 
+digital-resume           34 mins             ███████████████░░░░░░░░░░   61.31 % 
+soulcoach-engineering    18 mins             ████████░░░░░░░░░░░░░░░░░   33.26 % 
+app                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 min (1.76%)
+⏱ AI Coding Time: 1 min (2.13%)
 
-✍️ 0 lines written by AI, 51 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
 
 🔤 37,429 Input Tokens, 1,986 Output Tokens
 
@@ -138,7 +138,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 23:26:03 UTC
+ Last Updated on 24/12/2026 23:12:29 UTC
 <!--END_SECTION:waka-->
 
 
