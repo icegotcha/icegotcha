@@ -83,40 +83,20 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-Other                    33 mins             █████████░░░░░░░░░░░░░░░░   36.40 % 
-JSON                     32 mins             █████████░░░░░░░░░░░░░░░░   35.32 % 
-Python                   25 mins             ███████░░░░░░░░░░░░░░░░░░   27.10 % 
-Svelte                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+JSON                     32 mins             ████████████████████████░   96.76 % 
+Svelte                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
 
 🔥 Editors: 
-Codex Vscode             59 mins             ████████████████░░░░░░░░░   63.50 % 
-VS Code                  34 mins             █████████░░░░░░░░░░░░░░░░   36.50 % 
+VS Code                  34 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-soulcoach-engineering    59 mins             ████████████████░░░░░░░░░   63.50 % 
-digital-resume           34 mins             █████████░░░░░░░░░░░░░░░░   36.50 % 
+digital-resume           34 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 59 mins (63.5%)
-
-✍️ 1 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 1,053,254 Input Tokens, 212,019 Output Tokens
-
-💵 $77.78 Estimated AI Cost This Week
-
-🧠 8 AI Sessions, 6 AI Prompts
-
-GPT                      1 lines             █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 793 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -136,7 +116,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 22:36:18 UTC
+ Last Updated on 29/12/2026 02:04:12 UTC
 <!--END_SECTION:waka-->
 
 
