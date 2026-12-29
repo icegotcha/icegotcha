@@ -72,10 +72,10 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                299 commits         ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
-🌆 Daytime                220 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
-🌃 Evening                384 commits         ████████░░░░░░░░░░░░░░░░░   30.67 % 
-🌙 Night                  349 commits         ███████░░░░░░░░░░░░░░░░░░   27.88 % 
+🌞 Morning                299 commits         ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
+🌆 Daytime                220 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
+🌃 Evening                385 commits         ████████░░░░░░░░░░░░░░░░░   30.73 % 
+🌙 Night                  349 commits         ███████░░░░░░░░░░░░░░░░░░   27.85 % 
 ```
 
 
@@ -83,14 +83,13 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-JSON                     32 mins             ████████████████████████░   96.76 % 
-Svelte                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+JSON                     27 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  34 mins             █████████████████████████   100.00 % 
+VS Code                  27 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-digital-resume           34 mins             █████████████████████████   100.00 % 
+digital-resume           27 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -116,7 +115,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 02:04:12 UTC
+ Last Updated on 29/12/2026 23:54:39 UTC
 <!--END_SECTION:waka-->
 
 
