@@ -83,19 +83,38 @@ Feel free to checkout my personal website → [icegotcha.me](https://icegotcha.m
 
 ```text
 💬 Programming Languages: 
-JSON                     27 mins             █████████████████████████   100.00 % 
+JSON                     27 mins             ████████████████████████░   96.03 % 
+Other                    1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 
 🔥 Editors: 
-VS Code                  27 mins             █████████████████████████   100.00 % 
+VS Code                  27 mins             ████████████████████████░   96.03 % 
+Codex Vscode             1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 
 🐱‍💻 Projects: 
-digital-resume           27 mins             █████████████████████████   100.00 % 
+digital-resume           27 mins             ████████████████████████░   96.03 % 
+soulcoach-engineering    1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 1 min (3.97%)
+
+✍️ 0 lines written by AI, 17 lines written by hand (0.0% AI-written)
+
+🔤 97,459 Input Tokens, 5,994 Output Tokens
+
+💵 $23.91 Estimated AI Cost This Week
+
+🧠 4 AI Sessions, 3 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 1,343 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -115,7 +134,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/icegotcha/icegotcha/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 23:54:39 UTC
+ Last Updated on 30/12/2026 23:55:57 UTC
 <!--END_SECTION:waka-->
 
 
